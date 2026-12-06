@@ -52,3 +52,11 @@ dt_iso_time_timezone = dt.datetime.fromisoformat('1988-05-21T09:28Z')
 dt_iso_time_collapsed = dt.datetime.fromisoformat('19880521T0928')
 dt_iso_weekday_time = dt.datetime.fromisoformat('1988-W20-6T09:28')
 dt_iso_date_space_time = dt.datetime.fromisoformat('1988-05-21 09:28:38.635577')
+
+# classmethod datetime.fromisocalendar(year, week, day)
+# Return a datetime corresponding to the ISO calendar date specified by year, week and day.
+# The non-date components of the datetime are populated with their normal default values.
+# This is the inverse of the function datetime.isocalendar().
+
+fromisoccalendar_datetime = dt.datetime.fromisocalendar(1988, 20, 6)
+print(fromisoccalendar_datetime)
