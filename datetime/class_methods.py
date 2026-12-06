@@ -33,3 +33,22 @@ fromtimestamp_datetime = dt.datetime.fromtimestamp(86400)
 mother_birthday_ordinal = dt.datetime(1963, 12, 14).toordinal()
 fromordinal_datetime = dt.datetime.fromordinal(mother_birthday_ordinal)
 
+# classmethod datetime.fromisoformat(date_string)
+# Return a datetime corresponding to a date_string in any valid ISO 8601 format, 
+# with the following exceptions:
+
+# 1. Time zone offsets may have fractional seconds.
+# 2. The T separator may be replaced by any single unicode character.
+# 3. Fractional hours and minutes are not supported.
+# 4. Reduced precision dates are not currently supported (YYYY-MM, YYYY).
+# 5. Extended date representations are not currently supported (±YYYYYY-MM-DD).
+# 6. Ordinal dates are not currently supported (YYYY-OOO).
+
+# Examples
+dt_iso = dt.datetime.fromisoformat('1935-09-18')
+dt_iso_collapsed = dt.datetime.fromisoformat('19880521')
+dt_iso_time = dt.datetime.fromisoformat('1988-05-21T09:28')
+dt_iso_time_timezone = dt.datetime.fromisoformat('1988-05-21T09:28Z')
+dt_iso_time_collapsed = dt.datetime.fromisoformat('19880521T0928')
+dt_iso_weekday_time = dt.datetime.fromisoformat('1988-W20-6T09:28')
+dt_iso_date_space_time = dt.datetime.fromisoformat('1988-05-21 09:28:38.635577')
