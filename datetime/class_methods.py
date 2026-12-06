@@ -23,8 +23,3 @@ now_datetime = dt.datetime.now(tz=tz_havana)
 # the `epoch` January 1st, 1970
 
 fromtimestamp_datetime = dt.datetime.fromtimestamp(86400)
-
-# classmethod datetime.utcfromtimestamp(timestamp)
-# Return the UTC datetime corresponding to the POSIX timestamp, 
-# with tzinfo None. (The resulting object is naive.)
-
