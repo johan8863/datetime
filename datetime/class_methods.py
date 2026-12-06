@@ -1,16 +1,16 @@
-from datetime import datetime as dt
+import datetime as dt
 import pytz
 
 # classmethod datetime.today()
 # Return the current local date and time, with tzinfo None.
 
-today = dt.today()
+today = dt.datetime.today()
 
 # classmethod datetime.now(tz=None)
 # Return the current local date and time.
 
 tz_havana = pytz.timezone('America/Havana') # optional
-now_datetime = dt.now(tz=tz_havana)
+now_datetime = dt.datetime.now(tz=tz_havana)
 
 # classmethod datetime.fromtimestamp(timestamp, tz=None)
 
@@ -22,6 +22,9 @@ now_datetime = dt.now(tz=tz_havana)
 # As a reminder a timestamp is the time in seconds since 
 # the `epoch` January 1st, 1970
 
-# Note that the `tz` parameter can be set to adjust the timezone
+fromtimestamp_datetime = dt.datetime.fromtimestamp(86400)
 
-fromtimestamp_datetime = dt.fromtimestamp(86400)
+# classmethod datetime.utcfromtimestamp(timestamp)
+# Return the UTC datetime corresponding to the POSIX timestamp, 
+# with tzinfo None. (The resulting object is naive.)
+
