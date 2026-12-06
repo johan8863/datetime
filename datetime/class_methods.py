@@ -31,5 +31,5 @@ fromtimestamp_datetime = dt.datetime.fromtimestamp(86400)
 # second and microsecond of the result are all 0, and tzinfo is None.
 
 mother_birthday_ordinal = dt.datetime(1963, 12, 14).toordinal()
-
 fromordinal_datetime = dt.datetime.fromordinal(mother_birthday_ordinal)
+
