@@ -22,5 +22,6 @@ now_datetime = dt.now(tz=tz_havana)
 # As a reminder a timestamp is the time in seconds since 
 # the `epoch` January 1st, 1970
 
+# Note that the `tz` parameter can be set to adjust the timezone
+
 fromtimestamp_datetime = dt.fromtimestamp(86400)
-print(fromtimestamp_datetime)
