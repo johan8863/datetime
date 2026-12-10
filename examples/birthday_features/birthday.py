@@ -2,7 +2,7 @@ import datetime as dt
 
 def ask_for_birthday_date():
     try:
-        birthday = input("Please enter your birthda date in the format of 'DD/MM/YYYY': ")
+        birthday = input("Please enter your birthday date in the format of 'DD/MM/YYYY': ")
         birthday_date = dt.date.strptime(birthday, "%d/%m/%Y")
         today = dt.date.today()
 
