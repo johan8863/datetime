@@ -1,6 +1,10 @@
 import datetime as dt
 
 def next_birthday(birthday_date, today):
+    """
+    Returns a birthday date object in today's year if birthday
+    hasn't passed, otherwise with today's year + 1
+    """
     try:
         # build the birtday un current year
         next_bday = birthday_date.replace(year=today.year)
