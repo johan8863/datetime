@@ -28,17 +28,13 @@ def is_valid_date(year, month, day):
     if month - 1 not in range(len(MONTHS_DAYS)):
         return False
 
-    if is_leap_year:
-        if month == 2:
-            if day < 1 or day > 29:
-                return False
-        else:
-            if day < 1 or day > MONTHS_DAYS[month - 1][1]:
-                return False
-    else:
-        if day < 1 or day > MONTHS_DAYS[month - 1][1]:
-            return False
+    days_per_months = MONTHS_DAYS[month - 1][1]
 
+    if is_leap_year and month == 2:
+        days_per_months = 29
+    
+    if day < 1 or day > days_per_months:
+        return False
 
     return True
 
